@@ -57,7 +57,7 @@ I also work on **AI-powered solutions, dashboards, and automation systems**.
 ---
 
 ## 📫 Connect With Me
-🌐 Portfolio: https://fareehafakhar.online  
+🌐 Portfolio: https://fareehafakhar.com
 💼 LinkedIn: https://www.linkedin.com/in/fareeha-fakhar-web-developer/
 📧 Email: fareeha.a177@gmail.com
 
